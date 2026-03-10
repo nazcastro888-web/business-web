@@ -1,0 +1,148 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0B0B0F;
+    color: #E4E4E4;
+    padding: 50px 20px;
+}
+
+/* Main Container */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: #15151D;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #2A2A2A;
+    box-shadow: 0 0 20px rgba(0,224,255,0.08);
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #FFFFFF;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: #00E0FF;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #2A2A2A;
+    padding-bottom: 6px;
+}
+
+/* Paragraphs */
+p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #B5B5BD;
+}
+
+/* Labels */
+.label {
+    margin-top: 18px;
+    font-weight: 600;
+    color: #00E0FF;
+}
+
+/* Strong text */
+strong {
+    color: #FFFFFF;
+}
+
+/* Contact Form */
+.contact-form{
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+/* Inputs and textarea */
+.contact-form input,
+.contact-form textarea{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #2A2A2A;
+    background:#0F0F14;
+    color:#E4E4E4;
+    font-size:14px;
+    outline:none;
+}
+
+/* Focus effect */
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#00E0FF;
+    box-shadow:0 0 8px rgba(0,224,255,0.3);
+}
+
+/* Button */
+.contact-form button{
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    border-radius:20px;
+    background:#00E0FF;
+    color:#0B0B0F;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Button hover */
+.contact-form button:hover{
+    background:#1F8FFF;
+    box-shadow:0 0 10px rgba(0,224,255,0.4);
+}
+
+/* Founder Section */
+.founder {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 30px;
+    padding: 20px;
+    background: #111118;
+    border-left: 4px solid #00E0FF;
+    border-radius: 10px;
+}
+
+/* Founder image */
+.founder-img {
+    width: 200px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* Text next to image */
+.founder-text {
+    flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .founder {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .founder-img {
+        width: 150px;
+        margin-bottom: 15px;
+    }
+}

@@ -1,0 +1,103 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body - matte gaming background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0B0B0F;
+    color: #E4E4E4;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    font-size: 2.5rem;
+    color: #FFFFFF;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+p {
+    font-style: italic;
+    margin-bottom: 30px;
+    color: #A0A0A8;
+}
+
+/* Table Layout */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: separate;
+    border-spacing: 20px;
+}
+
+/* Remove default border */
+table, td {
+    border: none;
+}
+
+/* Product Card */
+td {
+    background: #15151D;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #2A2A2A;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+}
+
+/* Hover effect */
+td:hover {
+    transform: translateY(-8px);
+    border-color: #00E0FF;
+    box-shadow: 0 0 20px rgba(0,224,255,0.25);
+}
+
+/* Images */
+td img {
+    border-radius: 10px;
+    object-fit: cover;
+    height: 200px;
+}
+
+/* Product Name Row */
+tr:nth-child(even) td {
+    font-weight: 600;
+    color: #00E0FF;
+    background: #101016;
+}
+
+/* Buy Button */
+.buy-button input[type="checkbox"] {
+    display: none;
+}
+
+.buy-button span {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: #00E0FF;
+    color: #0B0B0F;
+    font-weight: 600;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Hover Button */
+.buy-button span:hover {
+    background: #1F8FFF;
+    box-shadow: 0 0 10px rgba(0,224,255,0.4);
+}
+
+/* When added */
+.buy-button input[type="checkbox"]:checked + span::after {
+    content: " ✓ Added";
+    margin-left: 8px;
+    color: #00FF9C;
+    font-weight: bold;
+}

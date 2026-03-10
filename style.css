@@ -1,0 +1,86 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body - matte gaming background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0B0B0F;
+    color: #E4E4E4;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 30px 20px;
+    background: #121218;
+    border-bottom: 1px solid #2A2A2A;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+}
+
+.header p {
+    font-style: italic;
+    color: #A0A0A8;
+    margin-top: 5px;
+}
+
+/* Navigation */
+#nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background: #15151D;
+    padding: 15px;
+    border-bottom: 1px solid #2A2A2A;
+}
+
+#nav a {
+    text-decoration: none;
+    color: #CFCFD6;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+/* Gaming hover glow */
+#nav a:hover {
+    background-color: #00E0FF;
+    color: #0B0B0F;
+    box-shadow: 0 0 12px rgba(0,224,255,0.4);
+    transform: translateY(-2px);
+}
+
+/* Main iframe section */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.main iframe {
+    border-radius: 12px;
+    background-color: #15151D;
+    border: 1px solid #2A2A2A;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background: #121218;
+    color: #8B8B94;
+    font-size: 0.9rem;
+    border-top: 1px solid #2A2A2A;
+}

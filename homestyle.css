@@ -1,0 +1,100 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0B0B0F;
+    color: #E4E4E4;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* HERO SECTION */
+.hero {
+    background: #15151D;
+    padding: 60px 30px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: auto;
+    border: 1px solid #2A2A2A;
+    box-shadow: 0 0 20px rgba(0,224,255,0.08);
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #A0A0A8;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Primary Button */
+
+.primary {
+    background: #00E0FF;
+    color: #0B0B0F;
+}
+
+.primary:hover {
+    background: #1F8FFF;
+    box-shadow: 0 0 12px rgba(0,224,255,0.4);
+}
+
+/* Secondary Button */
+
+.secondary {
+    border: 2px solid #00E0FF;
+    color: #00E0FF;
+}
+
+.secondary:hover {
+    background: #00E0FF;
+    color: #0B0B0F;
+}
+
+/* INTRO SECTION */
+
+.intro {
+    max-width: 800px;
+    margin: 50px auto;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    color: #B5B5BD;
+}
+
+/* HIGHLIGHTS */
+
+.highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
